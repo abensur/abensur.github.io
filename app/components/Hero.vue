@@ -2,11 +2,11 @@
   <section ref="rootEl" class="hero" aria-labelledby="hero-title">
     <div class="hero-card">
       <h1 id="hero-title">Rafael Abensur</h1>
-      <p class="hero-tagline">Staff software engineer · payments infrastructure · AI applications</p>
+      <p class="hero-tagline">Senior software engineer · product, data pipelines and AI tooling</p>
       <p class="hero-summary">
-        Staff software engineer with 15 years of experience building payment infrastructure and web applications.
+        Software engineer with 15 years of experience, most of it in fintech.
         <br/>
-        Currently building AI-powered products at Highticket; partner and founding engineer at a55.
+        Currently a Senior Software Engineer at Edgevanta, which builds AI pricing tools for construction contractors.
       </p>
       <ul class="hero-meta" aria-label="Location and languages">
         <li>Sao Paulo, Brazil</li>

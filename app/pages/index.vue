@@ -117,10 +117,10 @@ const timelineMilestones = [
   },
   {
     year: '2026',
-    title: 'Forward Engineer',
-    summary: 'Rebuilding the marketing funnel and admin platform of a US education SaaS, from edge routing to analytics.',
-    company: 'Highticket',
-    tech: ['TypeScript', 'React', 'Astro', 'Cloudflare Workers']
+    title: 'Senior Software Engineer',
+    summary: 'Product in Next.js and TypeScript, data pipelines in Python with Airflow and dbt, and AI tooling with LLMs and MCP.',
+    company: 'Edgevanta',
+    tech: ['TypeScript', 'Next.js', 'Python', 'Airflow', 'dbt', 'Snowflake', 'MCP']
   }
 ]
 const lineDuration = Number(Math.max(3.4, timelineMilestones.length * 0.28).toFixed(2))
